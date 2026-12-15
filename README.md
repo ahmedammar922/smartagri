@@ -4,7 +4,7 @@ Application web progressive (PWA) pour la gestion numérique des exploitations a
 
 **Module** : TP Développement Web Dynamique  
 **Établissement** : ENET'Com — 2e année IDSD  
-**Équipe** : Ahmed Ammar & Edam Abid
+**Équipe** : Ahmed Ammar & Edam Abid & Ahmed Ammar
 
 ---
 
